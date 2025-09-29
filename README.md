@@ -50,9 +50,9 @@
 
 ### 📫 How to reach me
 
-* [LinkedIn](#)
-* [Email](#)
-* [Portfolio](#) (coming soon)
+* [LinkedIn](#) (https://www.linkedin.com/in/arpan-p-n-238286170/)
+* [Email](#) (arpanpnayak@gmail.com)
+* [Portfolio](#) (https://arpanpnayak.netlify.app/)
 
 ### ⚡ Fun fact
 
